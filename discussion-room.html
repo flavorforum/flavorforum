@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 </head>
 <body>
 
@@ -42,6 +42,10 @@
             Join the room
           </a>
           <p class="join-note">Opens in a new tab. Works best in a recent version of Chrome, Firefox, Safari or Edge.</p>
+          <div class="alt-room" hidden>
+            <a class="btn btn-quiet alt-room-link" href="#" target="_blank" rel="noopener" hidden>Alternate room (Yandex Telemost) ↗</a>
+            <p class="join-note">Use this if the main room does not load, for example from Russia. Opens in a new tab; you can join without an account.</p>
+          </div>
         </div>
         <div class="room-rules">
           <h2>Before you join</h2>
@@ -74,5 +78,6 @@
   </div>
 </footer>
 
+<script src="assets/room-config.js"></script>
 </body>
 </html>

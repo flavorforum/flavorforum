@@ -39,6 +39,15 @@ curl -s -X POST https://api.daily.co/v1/meeting-tokens \
 
 It prints `{"token":"..."}`. The admin link is `https://flavorforum.in/room.html#t=` followed by the token. Keep it private and do not commit it here. The token expires on 1 January 2028; run the command again to make a new one.
 
+## Alternate meeting room
+
+The main room is the Daily room (`room.html`). Some participants, for example in Russia, cannot reach Daily, so the site also links to an alternate room on Yandex Telemost, which opens in a new tab.
+
+- The link is set in one place: `assets/room-config.js` (the line `ALTERNATE_ROOM = "..."`).
+- While it says `PASTE-TELEMOST-LINK-HERE`, nothing extra appears on the site.
+- Once a link is set, it appears on the Discussion room page (under "Join the room"), in the top bar of the room page, and on the room page's error screen.
+- Telemost meeting links do not expire, so the same link can be used for every session.
+
 ## Preprint watch and comments
 
 ### How it works

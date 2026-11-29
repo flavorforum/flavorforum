@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 <style>
 /* Room layout kept in this page so it never depends on a cached stylesheet */
 /* ---------- Buttons ---------- */
@@ -56,7 +56,10 @@ html, body.room-body { margin: 0; padding: 0; }
     <svg viewBox="0 0 30 30" aria-hidden="true"><g fill="currentColor"><circle cx="5" cy="5" r="3.58"/><circle cx="15" cy="5" r="2.48"/><circle cx="25" cy="5" r="0.89"/><circle cx="5" cy="15" r="2.47"/><circle cx="15" cy="15" r="3.58"/><circle cx="25" cy="15" r="1.62"/><circle cx="5" cy="25" r="1.10"/><circle cx="15" cy="25" r="1.63"/></g><circle cx="25" cy="25" r="3.6" fill="#b4651a"/></svg>
     <span class="brand-name">Flavor Forum</span>
   </a>
-  <span class="room-label">Discussion room</span>
+  <span class="room-right">
+    <a class="room-alt alt-room-link" href="#" target="_blank" rel="noopener" hidden><span class="long">Trouble connecting? </span>Alternate room ↗</a>
+    <span class="room-label">Discussion room</span>
+  </span>
 </header>
 
 <main class="room-main">
@@ -68,11 +71,13 @@ html, body.room-body { margin: 0; padding: 0; }
     <p id="status-text">This should take a few seconds.</p>
     <p class="room-actions" id="status-actions" hidden>
       <button type="button" class="btn" id="rejoin">Join again</button>
+      <a class="btn btn-quiet alt-room-link" href="#" target="_blank" rel="noopener" hidden>Use the alternate room ↗</a>
       <a class="btn btn-quiet" href="index.html">Go to the home page</a>
     </p>
   </section>
 </main>
 
+<script src="assets/room-config.js"></script>
 <script src="assets/vendor/daily-0.94.0.js"></script>
 <script>
 (function () {
