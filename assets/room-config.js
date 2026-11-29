@@ -12,7 +12,7 @@
 (function () {
   "use strict";
 
-  var ALTERNATE_ROOM = "PASTE-TELEMOST-LINK-HERE";
+  var ALTERNATE_ROOM = "https://telemost.yandex.com/j/60307032289433";
 
   if (!/^https:\/\//.test(ALTERNATE_ROOM)) return;
   var links = document.querySelectorAll(".alt-room-link");
