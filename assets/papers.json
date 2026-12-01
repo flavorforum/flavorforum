@@ -1,7 +1,102 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "window_days": 60,
  "papers": [
+  {
+   "id": "2611.36391",
+   "date": "2026-11-26",
+   "title": "ConCorD: A Compiler for Constructing Lattice QCD Correlators in Distillation",
+   "abstract": "We present ConCorD, a Python package that computes Euclidean correlation matrices of hadron operators in the distillation framework from a quark-level description of the operator basis. The ConCorD workflow consists of two stages, compile and run. In the compile stage, the user-provided operator basis is used to build a symbolic representation of the requested correlation matrix, whose Wick contractions are encoded as tensor-contraction graphs. The result is a portable plan, already reduced algebraically and optimized to a limited extent numerically, which by default depends neither on numerical data nor on the hardware. An intermediate optional stage aids in inspecting operational cost and memory requirements on a given hardware, before any numerical data are read. In the run stage, the required numerical inputs are loaded and the requested correlation matrix is evaluated. Correlation matrices evaluated using ConCorD have been validated for basic mesons and baryons, derivative and transported meson operators, two-meson systems, diquark-antidiquark tetraquarks, baryon-meson systems, dibaryons and the triton, using external independent contraction codes and exact flavor identities. Three-point functions with flavor-changing point currents are supported and are validated with externally supplied generalized perambulators. All validation tests agree to a relative precision of about $10^{-14}$ or better, except for local mesons at rest, which agree to the precision with which the stored distillation modes are orthonormal.",
+   "authors": [
+    {
+     "n": "Tanishk Shrimal",
+     "in": true
+    },
+    {
+     "n": "M. Padmanath",
+     "in": true
+    }
+   ],
+   "n_authors": 2,
+   "collaboration": "",
+   "institutes": [
+    "IMSc, Chennai",
+    "HBNI, Mumbai"
+   ],
+   "categories": [
+    "hep-lat",
+    "physics.comp-ph"
+   ],
+   "inspire": 3234522,
+   "html": true,
+   "html_checked": "2026-12-01",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "2611.36215",
+   "date": "2026-11-26",
+   "title": "Observation of Rare Semi-leptonic Decay $Σ^{+}\\to pe^{+}e^{-}$",
+   "abstract": "Using $(10087\\pm 44)\\times 10^6$$J/ψ$ events collected with the BESIII detector, the rare semi-leptonic decay $Σ^{+}\\to pe^{+}e^{-}$ is studied at an electron-positron collider experiment for the first time. The absolute branching fraction is measured to be $({2.07^{+0.74}_{-0.61}}_{\\rm stat.} \\pm 0.10_{\\rm syst.})\\times 10^{-5}$ with a statistical significance of $6.3σ$. As is typical for flavor-changing neutral-current hyperon decays, the $Σ^{+}\\to pe^{+}e^{-}$ decay is dominated by long-distance contributions. The measurement of its branching fraction, combined with the branching fractions of the already observed decays $Σ^+\\to pγ$ and $Σ^+ \\to p μ^+μ^-$, is essential for constraining Standard Model calculations, and provides critical experimental information for the study of new physics beyond the Standard Model.",
+   "authors": [
+    {
+     "n": "Neeraj Kumar",
+     "in": true
+    },
+    {
+     "n": "Jim Libby",
+     "in": true
+    }
+   ],
+   "n_authors": 767,
+   "collaboration": "BESIII",
+   "institutes": [
+    "Indian Inst. Tech., Madras"
+   ],
+   "categories": [
+    "hep-ex"
+   ],
+   "inspire": 3234536,
+   "html": true,
+   "html_checked": "2026-12-01",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "2611.35095",
+   "date": "2026-11-25",
+   "title": "Supercooled Quality Axions",
+   "abstract": "We study the possibility of realizing a supercooled first-order phase transition (FOPT) in a QCD axion scenario which maintains axion quality by preventing explicit global Peccei-Quinn symmetry breaking operators upto certain order. Based on an additional $U(1)$ gauge symmetry with classical conformal invariance, we show the viability of a FOPT during radiative symmetry breaking with strong supercooling which enhances the resulting gravitational wave (GW) amplitude. A large part of the currently allowed parameter space remains within reach of current and future GW detectors like LIGO-Virgo-KAGRA (LVK), CE, ET and BBO. The small but non-zero corrections to the QCD vacuum angle also keeps complementary detection prospects promising via electric dipole moment searches in addition to generic axion searches sensitive to axion-photon coupling. A part of the parameter space also remains consistent with axion being the dark matter in the Universe.",
+   "authors": [
+    {
+     "n": "Disha Bandyopadhyay",
+     "in": true
+    },
+    {
+     "n": "Debasish Borah",
+     "in": true
+    },
+    {
+     "n": "Sounak Dutta",
+     "in": true
+    },
+    {
+     "n": "Dhruv Ringe",
+     "in": true
+    }
+   ],
+   "n_authors": 4,
+   "collaboration": "",
+   "institutes": [
+    "Indian Inst. Tech., Guwahati"
+   ],
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "inspire": 3234407,
+   "html": true,
+   "html_checked": "2026-12-01",
+   "added": "2026-12-01"
+  },
   {
    "id": "2611.31388",
    "date": "2026-11-23",
@@ -32,7 +127,7 @@
    ],
    "inspire": 3233448,
    "html": false,
-   "html_checked": "2026-11-30",
+   "html_checked": "2026-12-01",
    "added": "2026-11-25"
   },
   {
