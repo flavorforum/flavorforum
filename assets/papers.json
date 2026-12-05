@@ -1,7 +1,108 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "window_days": 60,
  "papers": [
+  {
+   "id": "2612.06129",
+   "date": "2026-12-03",
+   "title": "Investigating Leptogenesis in a Modular $A_4$ Type-III Seesaw framework with Fast Cosmic Expansion",
+   "abstract": "In this work, we investigate a non-holomorphic modular $A_4$ extension of the Standard Model(SM) based on the Type-III seesaw mechanism, and study its implications for neutrino masses and leptogenesis. The non-holomorphic modular symmetry constrains the flavor structure of the Yukawa sector, while the additional scalar field modifies the expansion history of the early Universe, leading to a fast-expanding cosmological background during the leptogenesis epoch. The resulting neutrino mass matrices are tested with current neutrino oscillation data through a $χ^2$ analysis employing the experimentally allowed ranges of the neutrino mixing parameters and mass-squared differences. We further examine the generation of the baryon asymmetry via thermal leptogenesis arising from the CP-violating, out-of-equilibrium decays of the lightest fermion triplet. The mass spectrum of the fermion triplets is found to be consistent with the Davidson-Ibarra bound, allowing for a CP asymmetry sufficient to reproduce the observed baryon-to-photon ratio. We show that the enhanced Hubble expansion rate induced by the scalar field can significantly modify the washout dynamics and the resulting lepton asymmetry compared to the standard radiation-dominated scenario. Our results demonstrate the interplay between non-holomorphic modular flavor symmetry, non-standard cosmological expansion, neutrino mass generation, and the origin of the cosmic matter-antimatter asymmetry.",
+   "authors": [
+    {
+     "n": "Debjyoti Dutta",
+     "in": true
+    },
+    {
+     "n": "Priya",
+     "in": true
+    },
+    {
+     "n": "B.C. Chauhan",
+     "in": true
+    }
+   ],
+   "n_authors": 3,
+   "collaboration": "",
+   "institutes": [
+    "Department of Physics and Astronomical Science, Central University…"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "inspire": 3237570,
+   "html": true,
+   "html_checked": "2026-12-05",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "2612.05390",
+   "date": "2026-12-03",
+   "title": "Open-charm hadron production and collective-flow signatures in Pb+Pb collisions at $\\sqrt{s_{NN}}=$ 2.76 TeV and 5.02 TeV within the HYDJET++ model",
+   "abstract": "We investigate open-charm hadron production and collective flow signatures in Pb+Pb collisions at $\\sqrt{s_{NN}}=2.76$ and 5.02 TeV within the HYDJET++ framework, which includes thermal production via statistical hadronization and hard production from PYTHIA 6. We extend our RHIC study to the LHC regime. We first study the transverse-momentum spectra and their centrality dependence to investigate system-size sensitivity, followed by nuclear modification factors to characterize medium-induced energy loss, particle-yield ratios to probe charm-hadronization effects, and anisotropic flow coefficients to explore the collective dynamics of charm quarks. In addition, the study provides the first detailed predictions for the production and elliptic flow of $Λ_c^{+}$ and $Σ_c^{++}$, the triangular flow of $D^{*+}$, $D^{+}$, $Λ_c^{+}$, and $Σ_c^{++}$, and the quadrangular flow of $D^{0}$, $D^{*+}$, $D^{+}$, $Λ_c^{+}$, and $Σ_c^{++}$. These predictions probe in-medium interactions, initial-state fluctuations, and nonlinear flow effects on charm-quark dynamics. We further examine approximate number-of-constituent-quark scaling of the flow observables. A dedicated tuning of the heavy-flavor freeze-out and production parameters is performed, assuming early thermal freeze-out of heavy hadrons relative to light hadrons. The calculations are compared with ALICE and CMS measurements.. The model reasonably describes the measured observables at both energies, particularly in the low-$p_{T}$ region ($p_{T} < 6$ GeV/$c$). The observed fluctuations in the intermediate- and high-$p_{T}$ regions reflect known limitations in the treatment of charm-quark hadronization and medium-induced energy loss. The results capture key features of open-charm production and collective behaviour and provide predictions for future measurements.",
+   "authors": [
+    {
+     "n": "Sunidhi Saxena",
+     "in": true
+    },
+    {
+     "n": "Rajiv Gupta",
+     "in": true
+    },
+    {
+     "n": "Ajay Kumar",
+     "in": true
+    }
+   ],
+   "n_authors": 3,
+   "collaboration": "",
+   "institutes": [
+    "Banaras Hindu U."
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "inspire": 3237462,
+   "html": true,
+   "html_checked": "2026-12-05",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "2612.05314",
+   "date": "2026-12-03",
+   "title": "Charm-Quark Dynamics in Small and Large Systems with JETSCAPE",
+   "abstract": "We investigate charm-quark fragmentation and its medium modification using charm-hadron azimuthal correlations in JETSCAPE. The $D^0$--hadron and $Λ_c^+$--hadron associated yields and peak widths are studied in pp collisions at $\\sqrt{s}=13$ TeV with colored, colorless, and hybrid hadronization. The medium modification of $D^0$--hadron associated yields ($I_{\\mathrm{AA}}$) is studied in 0--10% central Pb--Pb collisions at $\\sqrt{s_{\\mathrm{NN}}}=5.02$ TeV using MATTER+LBT with colorless and hybrid hadronization. The predicted $I_{\\mathrm{AA}}$ depends strongly on trigger momentum, associated-particle momentum, and hadronization. For $D^0$ triggers with $8<p_{\\mathrm{T}}^{D^0}<50$ GeV/c, hybrid hadronization predicts more than twice the near-side and more than three times the away-side $I_{\\mathrm{AA}}$ values obtained with colorless hadronization in the lowest associated-particle momentum interval. In pp collisions, near-side correlations exhibit greater sensitivity to hadronization than away-side correlations, with yields and widths providing complementary constraints on string construction. None of the prescriptions reproduces the enhanced soft-particle yields measured for low-momentum charm-baryon triggers relative to charm-meson triggers. The calculated $Λ_c^+/D^0$ production ratios underestimate the measurements in both pp and Pb--Pb collisions at 5.02 TeV, while the nuclear modification factors ($R_{\\mathrm{AA}}$) differ substantially between hadronization prescriptions despite identical partonic energy-loss modeling. The momentum dependence of $I_{\\mathrm{AA}}$ highlights its potential to probe the medium-induced redistribution of particles accompanying charm hadrons. Its sensitivity to hadronization, particularly on the away side, reveals an additional source of model dependence in interpreting medium-induced modifications of heavy-flavor correlations.",
+   "authors": [
+    {
+     "n": "Swapnesh Khade",
+     "in": true
+    },
+    {
+     "n": "Ayan Kumar Manna",
+     "in": true
+    },
+    {
+     "n": "Jyoti Patter",
+     "in": true
+    },
+    {
+     "n": "Ankhi Roy",
+     "in": true
+    }
+   ],
+   "n_authors": 4,
+   "collaboration": "",
+   "institutes": [
+    "Indian Inst. Tech., Indore"
+   ],
+   "categories": [
+    "hep-ex",
+    "hep-ph"
+   ],
+   "inspire": 3237485,
+   "html": true,
+   "html_checked": "2026-12-05",
+   "added": "2026-12-05"
+  },
   {
    "id": "2612.03232",
    "date": "2026-12-02",
