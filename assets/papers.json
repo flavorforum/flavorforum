@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-10",
  "window_days": 60,
  "papers": [
+  {
+   "id": "2612.10459",
+   "date": "2026-12-07",
+   "title": "Gravitational transverse-momentum distributions and mechanical properties of pseudoscalar mesons",
+   "abstract": "We investigate the gravitational transverse-momentum distributions and momentum-space mechanical properties of the charged pion and kaon within a relativistic light-front quark model. Combining the model-independent matching of the longitudinal and transverse energy-momentum tensor columns with on-shell constituent matching for the light-front minus sector, we determine all ten gravitational distributions and all nine light-front tensor components for $π^+(u)$, $K^+(u)$, and $K^+(\\bar{s})$ in closed form from canonical vector distributions up to twist-4. Explicit $SU(3)$ flavor symmetry breaking and the constituent-to-hadron mass hierarchy generate a nodal boundary $a_4 = 0$ exclusively for $K^+(u)$ at large longitudinal momentum fraction $x$ and small transverse momentum $k_\\perp$, while the physical light-front energy density remains strictly positive throughout phase space. In momentum space, the transverse isotropic pressure and shear stress form an azimuthally symmetric ring of positive pressure with a central depletion at $k_\\perp = 0$, shifting flavor dominance from $K^+(u)$ at small $x$ to $K^+(\\bar{s})$ at large $x$. Finally, the boost-invariant, wave-function-independent stress anisotropy ratio $\\mathcal{R}_{T/L}$ remains strictly in the longitudinally dominated regime for $π^+(u)$ and $K^+(\\bar{s})$, whereas $K^+(u)$ crosses the isotropic threshold $\\mathcal{R}_{T/L} = 1$ at large $x$ to develop a bounded region of transverse stress dominance.",
+   "authors": [
+    {
+     "n": "Abi Jebarson A",
+     "in": true
+    },
+    {
+     "n": "Harleen Dahiya",
+     "in": true
+    }
+   ],
+   "n_authors": 2,
+   "collaboration": "",
+   "institutes": [
+    "Department of Physics, Dr. B. R. Ambedkar National Institute of…"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "inspire": 3239521,
+   "html": true,
+   "html_checked": "2026-12-10",
+   "added": "2026-12-10"
+  },
   {
    "id": "2612.06129",
    "date": "2026-12-03",
