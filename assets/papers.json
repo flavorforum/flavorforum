@@ -1,7 +1,120 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "window_days": 60,
  "papers": [
+  {
+   "id": "2612.15107",
+   "date": "2026-12-09",
+   "title": "Measurement of time-dependent $C\\!P$ violation parameters in B$^0_\\mathrm{(S)}$ $\\to$ J/$ψ$K$^0_\\mathrm{S}$ decays in proton-proton collisions at $\\sqrt{s}$ = 13.6 TeV",
+   "abstract": "A measurement of time-dependent $C\\!P$ violation parameters in B$^0$$\\to$ J/$ψ$K$^0_\\mathrm{S}$ and B$^0_\\mathrm{S}$$\\to$ J/$ψ$K$^0_\\mathrm{S}$ decays is presented, using proton-proton collision data collected with the CMS detector at the CERN LHC at $\\sqrt{s}$ = 13.6 TeV during 2022$-$2026, corresponding to an integrated luminosity of 299 fb$^{-1}$. The $C\\!P$-violating parameters $S$ and $C$, describing mixing-induced and direct $C\\!P$ violation, respectively, are extracted from fits to the time-dependent $C\\!P$ asymmetries, using samples of approximately 1.5 million reconstructed B$^0$ and 17$\\,$000 reconstructed B$^0_\\mathrm{S}$ signal candidates. The production flavor of the B meson is determined using a dedicated flavor-tagging framework based on the Particle Transformer architecture, with opposite-side muon, electron, and jet taggers providing a tagging power of 1.6% for B$^0$ decays, and an additional same-side tagger for B$^0_\\mathrm{S}$ decays increasing it to 8%. The measured values are $S_{\\mathrm{B}^0\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$ = 0.711 $\\pm$ 0.013 (stat) $\\pm$ 0.009 (syst), $C_{\\mathrm{B}^0\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$ = 0.011 $\\pm$ 0.011 (stat) $\\pm$ 0.006 (syst), $S_{\\mathrm{B}^0_\\mathrm{S}\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$= $-$0.06 $\\pm$ 0.19 (stat) $\\pm$ 0.01 (syst), and $C_{\\mathrm{B}^0_\\mathrm{S}\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$ = $-$0.16 $\\pm$ 0.21 (stat) $\\pm$ 0.01 (syst). The B$^0$ results have a precision comparable to that of the most precise previous measurement, and the B$^0_\\mathrm{S}$ results are the most precise to date. All results are consistent with predictions based on the standard model.",
+   "authors": [
+    {
+     "n": "Jyothsna Rani Komaragiri",
+     "in": true
+    },
+    {
+     "n": "Seema Bahinipati",
+     "in": true
+    },
+    {
+     "n": "Rishabh Raturi",
+     "in": true
+    },
+    {
+     "n": "Sunil Bansal",
+     "in": true
+    },
+    {
+     "n": "Vipin Bhatnagar",
+     "in": true
+    },
+    {
+     "n": "Bhawana Chauhan",
+     "in": true
+    },
+    {
+     "n": "Sushil Chauhan",
+     "in": true
+    },
+    {
+     "n": "Nitish Dhingra",
+     "in": true
+    },
+    {
+     "n": "Anureet Kaur",
+     "in": true
+    },
+    {
+     "n": "Harjot Kaur",
+     "in": true
+    },
+    {
+     "n": "Sunil Kumar",
+     "in": true
+    },
+    {
+     "n": "Tanvi Sheokand",
+     "in": true
+    },
+    {
+     "n": "Aayushi Singla",
+     "in": true
+    },
+    {
+     "n": "Kashish Verma",
+     "in": true
+    },
+    {
+     "n": "Ashutosh Bhardwaj",
+     "in": true
+    }
+   ],
+   "n_authors": 2515,
+   "collaboration": "CMS",
+   "institutes": [
+    "Bangalore, Indian Inst. Sci.",
+    "Indian Inst. Tech., Bhubaneswar",
+    "Panjab U.",
+    "Delhi U.",
+    "Indian Institute of Technology, Mandi",
+    "IIT, Jodhpur"
+   ],
+   "categories": [
+    "hep-ex"
+   ],
+   "inspire": 3240296,
+   "html": true,
+   "html_checked": "2026-12-11",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "2612.14850",
+   "date": "2026-12-09",
+   "title": "Observation of $ψ(3686) \\to \\bar{n} K^{+} K_{S}^{0} Ξ^{-} + \\mathrm{c.c.}$",
+   "abstract": "Using a sample of $(2712.4 \\pm 14.3) \\times 10^6$ $ψ(3686)$ events collected with the BESIII detector operating at the BEPCII collider, the decay $ψ(3686) \\to \\bar{n} K^{+} K_{S}^{0} Ξ^{-} + \\mathrm{c.c.}$ is observed for the first time with a significance of $10.3σ$, including systematic uncertainties. The corresponding branching fraction is measured to be $\\mathcal{B}(ψ(3686) \\to \\bar{n} K^{+} K_{S}^{0} Ξ^{-} + \\mathrm{c.c.}) = (2.05 \\pm 0.31_{\\mathrm{stat}} \\pm 0.20_{\\mathrm{syst}}) \\times 10^{-6}$, where the first uncertainty is statistical and the second systematic. No significant intermediate state is observed.",
+   "authors": [
+    {
+     "n": "Neeraj Kumar",
+     "in": true
+    },
+    {
+     "n": "Jim Libby",
+     "in": true
+    }
+   ],
+   "n_authors": 761,
+   "collaboration": "BESIII",
+   "institutes": [
+    "Indian Inst. Tech., Madras"
+   ],
+   "categories": [
+    "hep-ex"
+   ],
+   "inspire": 3240276,
+   "html": true,
+   "html_checked": "2026-12-11",
+   "added": "2026-12-11"
+  },
   {
    "id": "2612.10459",
    "date": "2026-12-07",
