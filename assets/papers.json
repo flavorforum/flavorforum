@@ -1,11 +1,192 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "window_days": 60,
  "papers": [
   {
+   "id": "2612.17320",
+   "date": "2026-12-10",
+   "title": "Search for pair production of leptoquarks decaying to electrons and quarks in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+   "abstract": "A search for the pair production of leptoquarks (LQs) decaying to electrons and jets is performed using proton-proton collision data recorded at a center-of-mass energy of 13 TeV with the CMS detector at the LHC. The data correspond to an integrated luminosity of 138 fb$^{-1}$ and were collected from 2016 to 2018. The LQs are assumed to decay promptly to a quark and an electron with a branching fraction $β$. The search targets a final state with two electrons and two jets. No excess of data over the background expectation is observed. Scalar LQs with $β=1$ are (expected to be) excluded at 95% confidence level for masses below 1710 (1760) GeV. The data are also interpreted to set exclusion limits on vector LQs considering the minimal and the Yang$-$Mills coupling scenarios. Vector LQs are (expected to be) excluded at 95% confidence level for $β=1$ below masses of 2110 (2170) GeV and below 2530 (2530) GeV for the minimal and Yang$-$Mills coupling scenarios, respectively.",
+   "authors": [
+    {
+     "n": "Jyothsna Rani Komaragiri",
+     "in": true
+    },
+    {
+     "n": "Seema Bahinipati",
+     "in": true
+    },
+    {
+     "n": "Rishabh Raturi",
+     "in": true
+    },
+    {
+     "n": "Sunil Bansal",
+     "in": true
+    },
+    {
+     "n": "Vipin Bhatnagar",
+     "in": true
+    },
+    {
+     "n": "Bhawana Chauhan",
+     "in": true
+    },
+    {
+     "n": "Sushil Chauhan",
+     "in": true
+    },
+    {
+     "n": "Nitish Dhingra",
+     "in": true
+    },
+    {
+     "n": "Anureet Kaur",
+     "in": true
+    },
+    {
+     "n": "Harjot Kaur",
+     "in": true
+    },
+    {
+     "n": "Sunil Kumar",
+     "in": true
+    },
+    {
+     "n": "Tanvi Sheokand",
+     "in": true
+    },
+    {
+     "n": "Aayushi Singla",
+     "in": true
+    },
+    {
+     "n": "Kashish Verma",
+     "in": true
+    },
+    {
+     "n": "Ashutosh Bhardwaj",
+     "in": true
+    }
+   ],
+   "n_authors": 2547,
+   "collaboration": "CMS",
+   "institutes": [
+    "Bangalore, Indian Inst. Sci.",
+    "Indian Inst. Tech., Bhubaneswar",
+    "Panjab U.",
+    "Delhi U.",
+    "Indian Institute of Technology, Mandi",
+    "Indian Inst. Tech., Kanpur"
+   ],
+   "categories": [
+    "hep-ex"
+   ],
+   "inspire": 3241190,
+   "html": true,
+   "html_checked": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "2612.17186",
+   "date": "2026-12-10",
+   "title": "Di-hadron pair invariant-mass distributions in $e^+e^-$ annihilation at NNLO in QCD",
+   "abstract": "We present the complete next-to-next-to-leading order (NNLO) QCD corrections to di-hadron production in electron-positron annihilation, differential in the energy of one hadron, the pair invariant-mass, and the polar angle. For pair invariant-masses well above the hadronic scale, the cross section factorizes into partonic coefficient functions and two single-hadron fragmentation functions. We calculate the coefficient functions using two complementary approaches: a direct calculation and a novel method based on crossing symmetry with semi-inclusive deep-inelastic scattering. The latter provides a framework that can be extended to a broader class of differential observables. Our results yield, for the first time at NNLO, the separate transverse and longitudinal contributions to the cross section. We compare our predictions with Belle measurements of $π$ and $K$ production, finding good agreement and a substantial reduction in theoretical uncertainties.",
+   "authors": [
+    {
+     "n": "Tobias Bruschke",
+     "in": false
+    },
+    {
+     "n": "Levente Fekésházy",
+     "in": false
+    },
+    {
+     "n": "Saurav Goyal",
+     "in": false
+    },
+    {
+     "n": "Sven-Olaf Moch",
+     "in": false
+    },
+    {
+     "n": "Vaibhav Pathak",
+     "in": true
+    },
+    {
+     "n": "V. Ravindran",
+     "in": true
+    },
+    {
+     "n": "Francesco Ventola",
+     "in": false
+    }
+   ],
+   "n_authors": 7,
+   "collaboration": "",
+   "institutes": [
+    "IMSc, Chennai"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "inspire": 3241150,
+   "html": true,
+   "html_checked": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "2612.16571",
+   "date": "2026-12-10",
+   "title": "Towards Foundation Models for HEP: Learning Universal Top-Quark Event Representations",
+   "abstract": "Top quark analyses often reconstruct the same particles and decay chains, yet train separate neural networks for different final states. We study shared event pretraining and its use in classifying single top quark production through flavour-changing neutral currents. Pretraining uses simulated proton-proton collisions at $\\sqrt{s}=13$~TeV from CMS Open Data for the later 2016 period, with one to four top quarks per event. A multilayer perceptron (MLP) and a detection transformer (DETR) predict generator-level particle kinematics and properties, decay relations, and event-level quantities. On a common validation sample, both complete setups classify top quarks in occupied target slots with accuracies above 0.81, but their assigned-only accuracies for jets from hadronic $W$ decays remain below 0.14. Top quark energy correlations range from 0.54 to 0.65, while correlations for a transverse mass formed from generator-level $W$ daughters are 0.23--0.24. These results come from setups with different training procedures. In a separate study with matched pretraining objectives and budgets, pretrained MLP and DETR variants each achieve a higher mean validation area under the receiver operating characteristic curve (AUC) than the same architecture trained from scratch across three seeds.",
+   "authors": [
+    {
+     "n": "A. Zaborenko",
+     "in": true
+    },
+    {
+     "n": "E. Abasov",
+     "in": true
+    },
+    {
+     "n": "L. Dudko",
+     "in": true
+    },
+    {
+     "n": "A. Markina",
+     "in": true
+    },
+    {
+     "n": "M. Perfilov",
+     "in": true
+    },
+    {
+     "n": "P. Volkov",
+     "in": true
+    },
+    {
+     "n": "G. Vorotnikov",
+     "in": true
+    }
+   ],
+   "n_authors": 7,
+   "collaboration": "",
+   "institutes": [
+    "SINP, Moscow"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "inspire": 3241019,
+   "html": true,
+   "html_checked": "2026-12-12",
+   "added": "2026-12-12"
+  },
+  {
    "id": "2612.15107",
    "date": "2026-12-09",
-   "title": "Measurement of time-dependent $C\\!P$ violation parameters in B$^0_\\mathrm{(S)}$ $\\to$ J/$ψ$K$^0_\\mathrm{S}$ decays in proton-proton collisions at $\\sqrt{s}$ = 13.6 TeV",
+   "title": "Measurement of time-dependent $C\\!P$ violation parameters in B$^0_\\mathrm{(S)}$$\\to$ J/$ψ$K$^0_\\mathrm{S}$ decays in proton-proton collisions at $\\sqrt{s}$ = 13.6 TeV",
    "abstract": "A measurement of time-dependent $C\\!P$ violation parameters in B$^0$$\\to$ J/$ψ$K$^0_\\mathrm{S}$ and B$^0_\\mathrm{S}$$\\to$ J/$ψ$K$^0_\\mathrm{S}$ decays is presented, using proton-proton collision data collected with the CMS detector at the CERN LHC at $\\sqrt{s}$ = 13.6 TeV during 2022$-$2026, corresponding to an integrated luminosity of 299 fb$^{-1}$. The $C\\!P$-violating parameters $S$ and $C$, describing mixing-induced and direct $C\\!P$ violation, respectively, are extracted from fits to the time-dependent $C\\!P$ asymmetries, using samples of approximately 1.5 million reconstructed B$^0$ and 17$\\,$000 reconstructed B$^0_\\mathrm{S}$ signal candidates. The production flavor of the B meson is determined using a dedicated flavor-tagging framework based on the Particle Transformer architecture, with opposite-side muon, electron, and jet taggers providing a tagging power of 1.6% for B$^0$ decays, and an additional same-side tagger for B$^0_\\mathrm{S}$ decays increasing it to 8%. The measured values are $S_{\\mathrm{B}^0\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$ = 0.711 $\\pm$ 0.013 (stat) $\\pm$ 0.009 (syst), $C_{\\mathrm{B}^0\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$ = 0.011 $\\pm$ 0.011 (stat) $\\pm$ 0.006 (syst), $S_{\\mathrm{B}^0_\\mathrm{S}\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$= $-$0.06 $\\pm$ 0.19 (stat) $\\pm$ 0.01 (syst), and $C_{\\mathrm{B}^0_\\mathrm{S}\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$ = $-$0.16 $\\pm$ 0.21 (stat) $\\pm$ 0.01 (syst). The B$^0$ results have a precision comparable to that of the most precise previous measurement, and the B$^0_\\mathrm{S}$ results are the most precise to date. All results are consistent with predictions based on the standard model.",
    "authors": [
     {
