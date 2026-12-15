@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "window_days": 60,
  "papers": [
+  {
+   "id": "2612.18268",
+   "date": "2026-12-11",
+   "title": "Boosting Top-to-charm Higgs decays with Manifold Learning",
+   "abstract": "Flavor-changing neutral currents (FCNCs) serve as a sensitive probe of physics beyond the Standard Model, though heavily suppressed rates make them difficult to isolate at the LHC. We introduce a predominantly unsupervised machine-learning framework to search for the rare FCNC decay $t\\to cH$ (with $H\\to b\\bar b$) using high-dimensional jet substructure and displaced-track observables. Our approach integrates nonlinear dimensionality reduction, specifically $t$-distributed stochastic neighbour embedding (t-SNE) and uniform manifold approximation and projection (UMAP), with supervised classification and unsupervised clustering. Using observables capturing jet substructure, heavy-flavor content, displaced tracks, secondary vertices, and energy correlations, we project the event space into a two-dimensional embedding. Despite this aggressive reduction, the low-dimensional representations preserve substantial signal-to-background discrimination; a LightGBM classifier trained solely on the two-dimensional coordinates reaches AUC scores of roughly 0.90 for t-SNE and 0.94 for UMAP. We further examine the geometric structure of these embeddings through clustering and feature-association analyses to pinpoint signal-enriched regions. Ultimately, our results indicate that the High-Luminosity LHC can exclude branching ratios for this rare top-to-charm-plus-Higgs decay down to approximately 0.01%.",
+   "authors": [
+    {
+     "n": "Amandip De",
+     "in": true
+    },
+    {
+     "n": "Amit Chakraborty",
+     "in": true
+    }
+   ],
+   "n_authors": 2,
+   "collaboration": "",
+   "institutes": [
+    "Department of Physics, SRM University-AP, Amaravati 522240, Andhra…"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-ex"
+   ],
+   "inspire": 3241543,
+   "html": true,
+   "html_checked": "2026-12-15",
+   "added": "2026-12-15"
+  },
   {
    "id": "2612.17320",
    "date": "2026-12-10",
