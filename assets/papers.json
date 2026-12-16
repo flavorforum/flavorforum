@@ -1,7 +1,38 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "window_days": 60,
  "papers": [
+  {
+   "id": "2612.20179",
+   "date": "2026-12-12",
+   "title": "A Universal Spin-Correlation Node in Quark Entanglement at the Electron-Ion Collider",
+   "abstract": "Entanglement has been observed in top-antitop pairs, whose decays reveal their spins; lighter quarks hadronize, and their spin analyzers are poorly known. We find a universal node in quark-antiquark spin correlations in deep-inelastic scattering whose position needs no analyzer calibration. At Born level, a transverse spin correlation changes sign at $Q^4+M^4=4\\varepsilon Q^2M^2$ (pair mass $M$, photon polarization parameter $\\varepsilon$), independent of quark mass, scattering angle and gluon density. For massless quarks, the node marks a separable state between entangled regions. The node can be tested across quark flavors at the Electron-Ion Collider, with light-quark dijets accessible at nominal integrated luminosities.",
+   "authors": [
+    {
+     "n": "Sanskriti Agrawal",
+     "in": true
+    },
+    {
+     "n": "Raktim Abir",
+     "in": true
+    }
+   ],
+   "n_authors": 2,
+   "collaboration": "",
+   "institutes": [
+    "Aligarh Muslim U."
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-ex",
+    "hep-th",
+    "nucl-th"
+   ],
+   "inspire": 3242422,
+   "html": true,
+   "html_checked": "2026-12-16",
+   "added": "2026-12-16"
+  },
   {
    "id": "2612.18268",
    "date": "2026-12-11",
@@ -215,8 +246,8 @@
   {
    "id": "2612.15107",
    "date": "2026-12-09",
-   "title": "Measurement of time-dependent $C\\!P$ violation parameters in B$^0_\\mathrm{(S)}$$\\to$ J/$ψ$K$^0_\\mathrm{S}$ decays in proton-proton collisions at $\\sqrt{s}$ = 13.6 TeV",
-   "abstract": "A measurement of time-dependent $C\\!P$ violation parameters in B$^0$$\\to$ J/$ψ$K$^0_\\mathrm{S}$ and B$^0_\\mathrm{S}$$\\to$ J/$ψ$K$^0_\\mathrm{S}$ decays is presented, using proton-proton collision data collected with the CMS detector at the CERN LHC at $\\sqrt{s}$ = 13.6 TeV during 2022$-$2026, corresponding to an integrated luminosity of 299 fb$^{-1}$. The $C\\!P$-violating parameters $S$ and $C$, describing mixing-induced and direct $C\\!P$ violation, respectively, are extracted from fits to the time-dependent $C\\!P$ asymmetries, using samples of approximately 1.5 million reconstructed B$^0$ and 17$\\,$000 reconstructed B$^0_\\mathrm{S}$ signal candidates. The production flavor of the B meson is determined using a dedicated flavor-tagging framework based on the Particle Transformer architecture, with opposite-side muon, electron, and jet taggers providing a tagging power of 1.6% for B$^0$ decays, and an additional same-side tagger for B$^0_\\mathrm{S}$ decays increasing it to 8%. The measured values are $S_{\\mathrm{B}^0\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$ = 0.711 $\\pm$ 0.013 (stat) $\\pm$ 0.009 (syst), $C_{\\mathrm{B}^0\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$ = 0.011 $\\pm$ 0.011 (stat) $\\pm$ 0.006 (syst), $S_{\\mathrm{B}^0_\\mathrm{S}\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$= $-$0.06 $\\pm$ 0.19 (stat) $\\pm$ 0.01 (syst), and $C_{\\mathrm{B}^0_\\mathrm{S}\\to \\mathrm{J}/ψ\\mathrm{K}^0_\\mathrm{S}}$ = $-$0.16 $\\pm$ 0.21 (stat) $\\pm$ 0.01 (syst). The B$^0$ results have a precision comparable to that of the most precise previous measurement, and the B$^0_\\mathrm{S}$ results are the most precise to date. All results are consistent with predictions based on the standard model.",
+   "title": "Measurement of time-dependent $C\\!P$ violation parameters in B$^0_\\mathrm{(S)}$ $\\to$ J/$ψ$K$^0_\\mathrm{S}$ decays in proton-proton collisions at $\\sqrt{s}$ = 13.6 TeV",
+   "abstract": "A measurement of time-dependent $CP$ violation parameters in $B^0 \\to J/\\psi K^0_S$ and $B^0_s \\to J/\\psi K^0_S$ decays is presented, using proton-proton collision data collected with the CMS detector at the CERN LHC at $\\sqrt{s} = 13.6$ TeV during 2022-2026, corresponding to an integrated luminosity of 299 fb$^{-1}$. The $CP$-violating parameters $S$ and $C$, describing mixing-induced and direct $CP$ violation, respectively, are extracted from fits to the time-dependent $CP$ asymmetries, using samples of approximately 1.5 million reconstructed $B^0$ and 17000 reconstructed $B^0_s$ signal candidates. The production flavor of the B meson is determined using a dedicated flavor-tagging framework based on the Particle Transformer architecture, with opposite-side muon, electron, and jet taggers providing a tagging power of 1.6% for $B^0$ decays, and an additional same-side tagger for $B^0_s$ decays increasing it to 8%. The measured values are $S_{B^0 \\to J/\\psi K^0_S} = 0.711 \\pm 0.013$ (stat) $\\pm 0.009$ (syst), $C_{B^0 \\to J/\\psi K^0_S} = 0.011 \\pm 0.011$ (stat) $\\pm 0.006$ (syst), $S_{B^0_s \\to J/\\psi K^0_S} = -0.06 \\pm 0.19$ (stat) $\\pm 0.01$ (syst), and $C_{B^0_s \\to J/\\psi K^0_S} = -0.16 \\pm 0.21$ (stat) $\\pm 0.01$ (syst). The $B^0$ results have a precision comparable to that of the most precise previous measurement, and the $B^0_s$ results are the most precise to date. All results are consistent with predictions based on the standard model.",
    "authors": [
     {
      "n": "Jyothsna Rani Komaragiri",
@@ -942,7 +973,7 @@
    "collaboration": "",
    "institutes": [
     "Delhi, Kirori Mal Coll.",
-    "Department of Physics, Chaudhary Charan Singh University, Meerut,…"
+    "Department of Physics, Chaudhary Charan Singh University,…"
    ],
    "categories": [
     "hep-ph"
