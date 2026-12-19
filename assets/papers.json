@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "window_days": 60,
  "papers": [
+  {
+   "id": "2612.29013",
+   "date": "2026-12-17",
+   "title": "Photon transverse momentum and interference in exclusive $J/ψ$ and $ϕ$ photoproduction in ultra-peripheral collisions with the Sartre event generator",
+   "abstract": "In ultra-peripheral collisions (UPCs), exclusive vector meson photoproduction is one of the cleanest probes of the gluon density at small $x$ in protons and nuclei. A complete description must include the photon transverse momentum and, for identical beams, the interference between the amplitudes in which either beam radiates the photon. We present an implementation of exclusive $J/ψ$ and $ϕ$ photoproduction in UPCs in the Sartre event generator that includes these effects at the amplitude level for A+A, p+A and p+p collisions. The amplitude is evaluated in coordinate space, with the photon field and the dipole amplitude given by the species of the two beam particles. In Pb+Pb the interference lowers the coherent spectrum at the smallest $p_T^2$ by up to a factor of two, also at forward rapidity, and the photon transverse momentum smears out the diffractive minima. For $J/ψ$, we agree with ATLAS near midrapidity at 5.36 TeV (MZ set) and with CMS, ALICE and LHCb at larger rapidities, but lie 35-75% (15-50%) above ALICE at midrapidity at 2.76 (5.02) TeV. We reproduce the LHCb $p_T^2$ shape at 5.02 TeV, including the diffractive minimum. We also show how the nuclear radius, the ultra-peripheral condition, and the charm-quark mass affect the result for two dipole parametrisations. For Au+Au at 200 GeV we extrapolate the dipole amplitude beyond $x_P=0.01$. The coherent cross section with a forward neutron agrees with PHENIX, and stays within 1.5$σ$ with incoherent production added. We describe the STAR incoherent spectrum without normalisation, and the coherent shape except the depth of the first minimum. For proton targets, we describe the ALICE p+Pb data and, with the MZ set, the LHCb p+p data at 7 and 13 TeV to about 10%. Refitting only the strange-quark mass to HERA $ϕ$ photoproduction, we also describe the CMS coherent $ϕ$ data in Pb+Pb at 5.36 TeV very well.",
+   "authors": [
+    {
+     "n": "Tobias Toll",
+     "in": true
+    },
+    {
+     "n": "Vaidehi Nattoja",
+     "in": true
+    }
+   ],
+   "n_authors": 2,
+   "collaboration": "",
+   "institutes": [
+    "Indian Inst. Tech., New Delhi"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "inspire": 3244987,
+   "html": true,
+   "html_checked": "2026-12-19",
+   "added": "2026-12-19"
+  },
   {
    "id": "2612.24692",
    "date": "2026-12-15",
@@ -84,7 +112,7 @@
    ],
    "inspire": 3243209,
    "html": false,
-   "html_checked": "2026-12-18",
+   "html_checked": "2026-12-19",
    "added": "2026-12-17"
   },
   {
