@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "window_days": 60,
  "papers": [
+  {
+   "id": "2612.34961",
+   "date": "2026-12-21",
+   "title": "Search for the magnetic-dipole transition $h_{c} \\to γχ_{c0}$ at BESIII",
+   "abstract": "Using $(2712.4\\pm14.3)\\times10^{6}$$ψ(3686)$ events collected by the BESIII detector at the BEPCII collider, we present a search for the magnetic-dipole transition $h_{c}\\rightarrowγχ_{c0}$. No significant signal is observed, and the upper limits on the branching fraction and partial width at the 90% confidence level are determined to be $\\mathcal B(h_{c}\\rightarrowγχ_{c0})<2.7\\times10^{-3}$ and $Γ(h_{c}\\rightarrowγχ_{c0})<2.6~{\\rm keV}$, respectively. These results provide the first experimental constraint on a magnetic-dipole transition between P-wave charmonium states.",
+   "authors": [
+    {
+     "n": "Neeraj Kumar",
+     "in": true
+    },
+    {
+     "n": "Jim Libby",
+     "in": true
+    }
+   ],
+   "n_authors": 771,
+   "collaboration": "BESIII",
+   "institutes": [
+    "Indian Inst. Tech., Madras"
+   ],
+   "categories": [
+    "hep-ex"
+   ],
+   "inspire": 3246843,
+   "html": true,
+   "html_checked": "2026-12-24",
+   "added": "2026-12-24"
+  },
   {
    "id": "2612.29013",
    "date": "2026-12-17",
@@ -112,7 +140,7 @@
    ],
    "inspire": 3243209,
    "html": false,
-   "html_checked": "2026-12-23",
+   "html_checked": "2026-12-24",
    "added": "2026-12-17"
   },
   {
