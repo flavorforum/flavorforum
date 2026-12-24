@@ -95,7 +95,17 @@ sub, sup { font-size: 0.72em; line-height: 0; }
 .ckm th { font-weight: 400; font-style: italic; font-size: 1.2rem; color: #9fadca; width: 2rem; height: 2rem; }
 .ckm td { padding: 0; }
 .ckm tbody td { border: 1px solid #2f4063; }
-.ckm span { display: grid; place-items: center; width: 5.2rem; height: 5.2rem; }
+.ckm button {
+  display: grid; place-items: center; width: 5.2rem; height: 5.2rem;
+  background: transparent; border: 0; cursor: pointer;
+}
+.ckm button:hover { background: rgba(255, 255, 255, 0.07); }
+.ckm button[aria-pressed="true"] { background: rgba(255, 255, 255, 0.13); box-shadow: inset 0 0 0 2px #2bb3a3; }
+.hero button:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+.ckm-info { width: 0; min-width: 100%; min-height: 8.5rem; padding: 0.9rem 0 0 2rem; text-align: center; }
+.ckm-value { font-size: 1.3rem; }
+.ckm-info .nowrap { white-space: nowrap; }
+.ckm-note { font-family: var(--sans); font-size: 0.78rem; color: #9fadca; margin-top: 0.3rem; }
 .ckm i { display: block; width: calc(var(--r) * 1.05rem); height: calc(var(--r) * 1.05rem); border-radius: 50%; background: #f3f5fa; }
 .ckm .hl i { background: #2bb3a3; }
 
@@ -277,7 +287,7 @@ ol.talks li:last-child .talk-row { border-bottom: 0; }
   html { font-size: 16px; }
   .site-nav { gap: 0.25rem 0.95rem; font-size: 0.84rem; }
   .hero h1 { font-size: 2.05rem; }
-  .ckm span { width: 4.4rem; height: 4.4rem; }
+  .ckm button { width: 4.4rem; height: 4.4rem; }
   .ckm i { width: calc(var(--r) * 0.9rem); height: calc(var(--r) * 0.9rem); }
   .page-title, .soon h1 { font-size: 1.75rem; }
   .talk-h1 { font-size: 1.5rem; }

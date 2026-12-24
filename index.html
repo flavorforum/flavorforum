@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=8">
+<link rel="stylesheet" href="assets/style.css?v=9">
 </head>
 <body>
 
@@ -44,22 +44,32 @@
             <thead><tr><td></td><th scope="col">d</th><th scope="col">s</th><th scope="col">b</th></tr></thead>
             <tbody>
               <tr><th scope="row">u</th>
-                <td><span style="--r:3.58" role="img" aria-label="V u d is about 0.974"><i></i></span></td>
-                <td><span style="--r:2.48" role="img" aria-label="V u s is about 0.225"><i></i></span></td>
-                <td><span style="--r:0.89" role="img" aria-label="V u b is about 0.0037"><i></i></span></td>
+                <td><button type="button" style="--r:3.58" data-el="ud" aria-pressed="false" aria-controls="ckm-info" aria-label="Show V u d"><i></i></button></td>
+                <td><button type="button" style="--r:2.48" data-el="us" aria-pressed="false" aria-controls="ckm-info" aria-label="Show V u s"><i></i></button></td>
+                <td><button type="button" style="--r:0.89" data-el="ub" aria-pressed="false" aria-controls="ckm-info" aria-label="Show V u b"><i></i></button></td>
               </tr>
               <tr><th scope="row">c</th>
-                <td><span style="--r:2.47" role="img" aria-label="V c d is about 0.225"><i></i></span></td>
-                <td><span style="--r:3.58" role="img" aria-label="V c s is about 0.973"><i></i></span></td>
-                <td><span style="--r:1.62" role="img" aria-label="V c b is about 0.042"><i></i></span></td>
+                <td><button type="button" style="--r:2.47" data-el="cd" aria-pressed="false" aria-controls="ckm-info" aria-label="Show V c d"><i></i></button></td>
+                <td><button type="button" style="--r:3.58" data-el="cs" aria-pressed="false" aria-controls="ckm-info" aria-label="Show V c s"><i></i></button></td>
+                <td><button type="button" style="--r:1.62" data-el="cb" aria-pressed="false" aria-controls="ckm-info" aria-label="Show V c b"><i></i></button></td>
               </tr>
               <tr><th scope="row">t</th>
-                <td><span style="--r:1.1" role="img" aria-label="V t d is about 0.0086"><i></i></span></td>
-                <td><span style="--r:1.63" role="img" aria-label="V t s is about 0.041"><i></i></span></td>
-                <td><span class="hl" style="--r:3.6" role="img" aria-label="V t b is about 0.999"><i></i></span></td>
+                <td><button type="button" style="--r:1.1" data-el="td" aria-pressed="false" aria-controls="ckm-info" aria-label="Show V t d"><i></i></button></td>
+                <td><button type="button" style="--r:1.63" data-el="ts" aria-pressed="false" aria-controls="ckm-info" aria-label="Show V t s"><i></i></button></td>
+                <td><button type="button" class="hl" style="--r:3.6" data-el="tb" aria-pressed="false" aria-controls="ckm-info" aria-label="Show V t b"><i></i></button></td>
               </tr>
             </tbody>
           </table>
+          <div id="ckm-info" class="ckm-info" aria-live="polite"></div>
+          <template id="ckm-ud"><p class="ckm-value">|V<sub>ud</sub>| ≈ 0.974</p><p>Pion beta decay: <span class="nowrap">π<sup>+</sup> → π<sup>0</sup> e<sup>+</sup> ν<sub>e</sub></span></p><p class="ckm-note">The most precise value comes from nuclear beta decays.</p></template>
+          <template id="ckm-us"><p class="ckm-value">|V<sub>us</sub>| ≈ 0.225</p><p>Semileptonic kaon decay: <span class="nowrap">K → π ℓ ν</span></p></template>
+          <template id="ckm-ub"><p class="ckm-value">|V<sub>ub</sub>| ≈ 0.0037</p><p>Semileptonic B decay: <span class="nowrap">B → π ℓ ν</span></p></template>
+          <template id="ckm-cd"><p class="ckm-value">|V<sub>cd</sub>| ≈ 0.225</p><p>Semileptonic D decay: <span class="nowrap">D → π ℓ ν</span></p></template>
+          <template id="ckm-cs"><p class="ckm-value">|V<sub>cs</sub>| ≈ 0.973</p><p>Semileptonic D decay: <span class="nowrap">D → K ℓ ν</span></p></template>
+          <template id="ckm-cb"><p class="ckm-value">|V<sub>cb</sub>| ≈ 0.042</p><p>Semileptonic B decay: <span class="nowrap">B → D<sup>(*)</sup> ℓ ν</span></p></template>
+          <template id="ckm-td"><p class="ckm-value">|V<sub>td</sub>| ≈ 0.0086</p><p>B<sub>d</sub> meson mixing: <span class="nowrap">B<sup>0</sup> ↔ B̄<sup>0</sup></span></p><p class="ckm-note">Enters through top-quark loops.</p></template>
+          <template id="ckm-ts"><p class="ckm-value">|V<sub>ts</sub>| ≈ 0.041</p><p>B<sub>s</sub> meson mixing: <span class="nowrap">B<sub>s</sub><sup>0</sup> ↔ B̄<sub>s</sub><sup>0</sup></span></p><p class="ckm-note">Enters through top-quark loops.</p></template>
+          <template id="ckm-tb"><p class="ckm-value">|V<sub>tb</sub>| ≈ 0.999</p><p>B<sub>s</sub> meson mixing: <span class="nowrap">B<sub>s</sub><sup>0</sup> ↔ B̄<sub>s</sub><sup>0</sup></span></p><p class="ckm-note">Enters the top loop. The direct measurement is from single top production, not a meson process.</p></template>
         </figure>
       </div>
     </section>
@@ -113,7 +123,25 @@
   </div>
 </footer>
 
-<script src="assets/talks.js"></script>
+<script>
+  (function () {
+    var info = document.getElementById("ckm-info");
+    var buttons = document.querySelectorAll(".ckm button");
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var open = b.getAttribute("aria-pressed") !== "true";
+        buttons.forEach(function (o) { o.setAttribute("aria-pressed", "false"); });
+        info.textContent = "";
+        if (!open) return;
+        b.setAttribute("aria-pressed", "true");
+        info.appendChild(document.getElementById("ckm-" + b.getAttribute("data-el")).content.cloneNode(true));
+      });
+    });
+  })();
+</script>
+<script src="assets/talks.js?v=2"></script>
 <script src="assets/site.js?v=2"></script>
+<script data-goatcounter="https://flavorforum.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
