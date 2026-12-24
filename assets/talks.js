@@ -19,6 +19,19 @@
 
 window.TALKS = [
   {
+    id: "2026-11-rajeev",
+    date: "2026-11-29",
+    time: "4:00 PM IST",
+    title: "LFV in flavourful SMEFT: Dimension-Six Running versus Dimension-Eight Mixing",
+    speaker: "N. Rajeev",
+    affiliation: "Postdoctoral Fellow, JINR Dubna",
+    paper: { label: "arXiv:2610.12373", url: "https://arxiv.org/abs/2610.12373" },
+    abstract: [
+      "We study how charged-lepton flavour violation (CLFV) generated in the τ sector propagates into the μ → e sector within the Standard Model Effective Field Theory (SMEFT). Assuming that new physics at a scale Λ ≫ v produces only dimension-6 operators that mediate τ → e and τ → μ transitions, we identify and compare the three mechanisms that induce μ → e observables. All three originate from double insertions of the two τ → ℓ operators and scale as C<sub>6</sub><sup>τe</sup>C<sub>6</sub><sup>τμ</sup>/Λ<sup>4</sup>. (T1) Renormalization-group mixing misaligns the charged-lepton mass matrix, and the rotation to the mass basis generates dimension-6 μ → e operators. (T2) A finite, non-logarithmic remainder, which we find to be negligible. (T3) The overall divergence renormalizes dimension-8 operators, contributing after electroweak symmetry breaking. Since T1 and T3 carry no relative power of Λ, neither can be neglected at any scale, and only their comparison reveals which mechanism, and hence which μ → e observable, most strongly probes a given operator pair.",
+      "Surveying the Warsaw-basis operators, we classify representative (τ → e, τ → μ) pairs into T1-dominated, T3-dominated, and T1–T3-comparable regimes, and explain the hierarchy through the underlying mixing chains. Translating current μ → eγ, μ → eee and μ → e conversion limits into bounds on products of τ → ℓ Wilson coefficients, we find that they exceed the direct τ-decay constraints by factors of ten to several hundred. Excluding either T1 or T3 would miss these limits by orders of magnitude for some pairs, and shift them by factors of two to three in others. Interpreting μ → e data as a probe of τ flavour violation therefore requires both the dimension-6 RG running and the dimension-8 mixing contributions."
+    ]
+  },
+  {
     id: "2026-05-rajeev",
     date: "2026-05-30",
     time: "7:00 PM IST",

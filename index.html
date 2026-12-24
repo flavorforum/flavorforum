@@ -9,14 +9,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
 
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="Flavor Forum home">
-      <svg viewBox="0 0 30 30" aria-hidden="true"><g fill="currentColor"><circle cx="5" cy="5" r="3.58"/><circle cx="15" cy="5" r="2.48"/><circle cx="25" cy="5" r="0.89"/><circle cx="5" cy="15" r="2.47"/><circle cx="15" cy="15" r="3.58"/><circle cx="25" cy="15" r="1.62"/><circle cx="5" cy="25" r="1.10"/><circle cx="15" cy="25" r="1.63"/></g><circle cx="25" cy="25" r="3.6" fill="#b4651a"/></svg>
+      <svg viewBox="0 0 30 30" aria-hidden="true"><g fill="currentColor"><circle cx="5" cy="5" r="3.58"/><circle cx="15" cy="5" r="2.48"/><circle cx="25" cy="5" r="0.89"/><circle cx="5" cy="15" r="2.47"/><circle cx="15" cy="15" r="3.58"/><circle cx="25" cy="15" r="1.62"/><circle cx="5" cy="25" r="1.10"/><circle cx="15" cy="25" r="1.63"/></g><circle cx="25" cy="25" r="3.6" fill="#12897f"/></svg>
       <span class="brand-name">Flavor Forum</span>
     </a>
     <nav class="site-nav" aria-label="Main">
@@ -29,20 +29,49 @@
 </header>
 
 <main>
-  <div class="wrap">
-
     <section class="hero">
-      <p class="kicker">Flavor physics in India</p>
-      <h1>Monthly talks and discussions on flavor physics.</h1>
-      <p>Flavor Forum is a platform for PhD students and postdocs in India working on flavor physics. Each month a participant presents their work, and the talk is followed by an open discussion.</p>
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Monthly talks and discussions on flavor physics.</h1>
+          <p>Flavor Forum is a platform for PhD students and postdocs in India working on flavor physics. Each month a participant presents their work, and the talk is followed by an open discussion.</p>
+          <p class="hero-actions">
+            <a class="btn" href="discussion-room.html">Go to the discussion room</a>
+            <a class="btn btn-quiet" href="past-talks.html">Browse past talks</a>
+          </p>
+        </div>
+        <figure class="ckm">
+          <table aria-label="Magnitudes of the CKM matrix elements">
+            <thead><tr><td></td><th scope="col">d</th><th scope="col">s</th><th scope="col">b</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">u</th>
+                <td><span style="--r:3.58" role="img" aria-label="V u d is about 0.974"><i></i></span></td>
+                <td><span style="--r:2.48" role="img" aria-label="V u s is about 0.225"><i></i></span></td>
+                <td><span style="--r:0.89" role="img" aria-label="V u b is about 0.0037"><i></i></span></td>
+              </tr>
+              <tr><th scope="row">c</th>
+                <td><span style="--r:2.47" role="img" aria-label="V c d is about 0.225"><i></i></span></td>
+                <td><span style="--r:3.58" role="img" aria-label="V c s is about 0.973"><i></i></span></td>
+                <td><span style="--r:1.62" role="img" aria-label="V c b is about 0.042"><i></i></span></td>
+              </tr>
+              <tr><th scope="row">t</th>
+                <td><span style="--r:1.1" role="img" aria-label="V t d is about 0.0086"><i></i></span></td>
+                <td><span style="--r:1.63" role="img" aria-label="V t s is about 0.041"><i></i></span></td>
+                <td><span class="hl" style="--r:3.6" role="img" aria-label="V t b is about 0.999"><i></i></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </figure>
+      </div>
     </section>
+
+  <div class="wrap">
 
     <div class="home-grid">
 
       <section class="recent" aria-labelledby="recent-h">
         <div class="section-head">
           <h2 id="recent-h">Recent talks</h2>
-          <a href="past-talks.html">All past talks →</a>
+          <a href="past-talks.html">All past talks</a>
         </div>
         <ol class="talks" id="recent-talks"></ol>
         <noscript><p>See the <a href="past-talks.html">list of past talks</a>.</p></noscript>
@@ -58,16 +87,6 @@
             <dt>Format</dt><dd>General discussion, no fixed speaker</dd>
             <dt>Date</dt><dd class="tba">To be announced</dd>
             <dt>Who</dt><dd>Open to all</dd>
-          </dl>
-        </article>
-
-        <article class="ad ad-talk">
-          <p class="ad-kind">Talk</p>
-          <h3>LFV in flavourful SMEFT: Dimension-Six Running versus Dimension-Eight Mixing</h3>
-          <dl class="ad-meta">
-            <dt>Speaker</dt><dd>N. Rajeev</dd>
-            <dt>Date</dt><dd class="tba">29 Nov, 4 pm (IST)</dd>
-            <dt>Paper</dt><dd><a href="https://arxiv.org/abs/2610.12373" rel="noopener">arXiv:2610.12373</a></dd>
           </dl>
         </article>
 
