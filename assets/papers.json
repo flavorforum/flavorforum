@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-29",
  "window_days": 60,
  "papers": [
+  {
+   "id": "2612.41994",
+   "date": "2026-12-25",
+   "title": "Modular $A_5$ Inverse Seesaw Model for Neutrinos",
+   "abstract": "We perform a detailed study of neutrino masses and lepton mixing in the framework of modular $A_5$ flavor symmetry realized through the inverse seesaw mechanism. The construction of the weight-2 quintet modular forms of level 5 in terms of Dedekind eta-functions gives the modular structure needed to describe the flavor dependent Yukawa couplings. The inverse seesaw mechanism naturally allows for small active neutrino masses, while permitting an extended neutral fermion sector. We perform a numerical analysis to study the phenomenological viability of the model taking into account the present $3σ$ ranges of the neutrino oscillation data and the cosmological constraint on the sum of the absolute neutrino masses. We show that our numerical results reproduce the observed neutrino mixing parameters in the normal mass ordering with a minimum chi-square value of $χ_{\\min}^{2}\\simeq 1.48$. We also investigate the dependence of the neutrino mixing observables and the Dirac CP-violating phase on the complex modulus parameter \\(τ\\). Finally we discuss implications of the model for neutrinoless double beta decay and study the correlation between the effective Majorana mass $\\lvert m_{ee}\\rvert$ and the lightest active neutrino mass.",
+   "authors": [
+    {
+     "n": "H. Bora",
+     "in": true
+    },
+    {
+     "n": "Ng.K. Francis",
+     "in": true
+    }
+   ],
+   "n_authors": 2,
+   "collaboration": "",
+   "institutes": [
+    "Department of Physics, University of Science and Technology…",
+    "School of Physical Sciences, Jawaharlal Nehru University, New…"
+   ],
+   "categories": [
+    "hep-ph"
+   ],
+   "inspire": 3248421,
+   "html": true,
+   "html_checked": "2026-12-29",
+   "added": "2026-12-29"
+  },
   {
    "id": "2612.34961",
    "date": "2026-12-21",
