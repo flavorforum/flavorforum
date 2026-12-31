@@ -1,12 +1,112 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "window_days": 60,
  "papers": [
   {
+   "id": "2612.48819",
+   "date": "2026-12-30",
+   "title": "Angular observables in the five-body decay $\\bar B\\to D_1(\\to D^*(\\to Dπ)π)\\ell^-\\barν_\\ell$",
+   "abstract": "We present the angular distribution of the cascade decay $\\bar B\\to D_1(2420)(\\to D^*(\\to Dπ)π)\\ell^-\\barν_\\ell$ in the Standard Model, using the helicity-amplitude formalism with full dependence on the charged-lepton mass. The strong decay $D_1\\to D^*π$ is described by two complex helicity couplings, which allow for an $S$-wave admixture, with a relative strong phase, to the $D$ wave that is exact in the heavy-quark limit. The six-fold differential rate is expressed in terms of 65 angular structures. Parity in the strong decays implies 25 linear relations among their coefficients, leaving 40 linearly independent combinations, of which 29 are $CP$-even and 11 are $CP$-odd. The latter give rise to $CP$ asymmetries that constitute null tests of the Standard Model. The $S$--$D$ strong phase generates $\\hat T$-odd, $CP$-even observables that have no counterpart in $\\bar B\\to D^*\\ell^-\\barν_\\ell$. We propose observables that require only one-dimensional fits or angular asymmetries. Suitable ratios determine the $D_1\\to D^*π$ couplings without form-factor input. Using light-cone sum-rule (LCSR) form factors, we find $R(D_1)\\simeq0.10$--$0.11$ for the two LCSR solutions, whereas the longitudinal $D_1$ polarization fraction and the angular asymmetry $A_ϕ^C$ for $\\ell=μ$, and the forward--backward asymmetry $A_{FB}^\\ell$ for $\\ell=τ$ clearly discriminate between them. With the $S$--$D$ mixing parameters measured by LHCb, the $\\hat T$-odd asymmetry $A_ϕ^T$ reaches up to about $10^{-2}$, providing a direct probe of the $D_1\\to D^*π$ strong phase.",
+   "authors": [
+    {
+     "n": "Nilakshi Das",
+     "in": true
+    },
+    {
+     "n": "Tejhas Kapoor",
+     "in": false
+    },
+    {
+     "n": "Rusa Mandal",
+     "in": true
+    }
+   ],
+   "n_authors": 3,
+   "collaboration": "",
+   "institutes": [
+    "Indian Inst. Tech., Gandhinagar"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-ex"
+   ],
+   "inspire": 3249571,
+   "html": true,
+   "html_checked": "2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "2612.47116",
+   "date": "2026-12-29",
+   "title": "Revisiting the LHC limits on doubly charged scalar masses in the realistic Type-II seesaw model",
+   "abstract": "In the Type-II seesaw model with a small triplet vacuum expectation value, the doubly charged scalar decays into same-sign lepton pairs with branching ratios fixed by the neutrino mass matrix, i.e. by the mass ordering, the lightest neutrino mass and the CP phases. We reinterpret the ATLAS and CMS multilepton searches (about $140~{\\rm fb}^{-1}$ at $\\sqrt{s}=13$ TeV) with these branching ratios, for pair and associated $H^{\\pm\\pm}H^\\mp$ production. The strongest existing bound, from ATLAS with democratic branching ratios and pair production, is about 1010 GeV for the Type-II triplet. Under the same assumptions we find an expected exclusion limit weaker by almost 100 GeV. Depending on the leptonic branching fractions predicted by the model, the corresponding mass limit ranges from $800$-$920$ GeV, which is around $200$ GeV weaker than the existing bound in the $τ$-rich regions. Including associated production in the signal model strengthens the mass bounds by around 100 GeV. The CMS search, which uses hadronically decaying $τ$ leptons, is almost insensitive to the flavour structure. So both searches are complementary, and their combination raises mostly the weakest ATLAS bound by up to 80 GeV. Combining both searches and production modes gives an expected lower bound $m_{H^{\\pm\\pm}}>970$ GeV for both mass orderings, lightest neutrino mass up to $0.1$ eV and all Majorana phases.",
+   "authors": [
+    {
+     "n": "Kirtiman Ghosh",
+     "in": true
+    },
+    {
+     "n": "Debabrata Sahoo",
+     "in": true
+    },
+    {
+     "n": "Sahin Taufika",
+     "in": true
+    }
+   ],
+   "n_authors": 3,
+   "collaboration": "",
+   "institutes": [
+    "Bhubaneswar, Inst. Phys.",
+    "HBNI, Mumbai",
+    "NISER, Jatni"
+   ],
+   "categories": [
+    "hep-ph",
+    "hep-ex"
+   ],
+   "inspire": 3249248,
+   "html": true,
+   "html_checked": "2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "2612.44399",
+   "date": "2026-12-28",
+   "title": "Spin density matrix elements in exclusive $ϕ$-meson muoproduction at COMPASS",
+   "abstract": "The first complete measurement of all spin density matrix elements (SDMEs) in exclusive $ϕ$-meson muoproduction on the proton is presented. The analysis is based on data collected by the COMPASS experiment in 2016 with a 160~GeV/$c$ polarised muon beam incident on an unpolarised liquid-hydrogen target. The SDMEs are obtained from the three-dimensional angular distribution of the decay kaons using an unbinned maximum-likelihood method, including acceptance and residual-background corrections. The results show the dominance of helicity-conserving transitions, accompanied by significant violation of $s$-channel helicity conservation. In particular, a non-zero $r^5_{00}$ is observed with a significance exceeding five standard deviations, providing strong evidence for a non-vanishing helicity-flip contribution. Unnatural-parity exchange is found to be strongly suppressed relative to natural-parity exchange. This behaviour is consistent with the predominantly hidden-strangeness structure of the $ϕ$ meson, for which non-strange light-meson exchange contributions are expected to be suppressed. The results are compared with previous measurements of exclusive $ρ^0$ and $ω$ production, providing insight into helicity dynamics and natural- versus unnatural-parity exchange in exclusive vector-meson production across different kinematic regimes.",
+   "authors": [
+    {
+     "n": "S.S. Dasgupta",
+     "in": true
+    },
+    {
+     "n": "S. Sarkar",
+     "in": true
+    },
+    {
+     "n": "L. Sinha",
+     "in": true
+    }
+   ],
+   "n_authors": 167,
+   "collaboration": "",
+   "institutes": [
+    "Calcutta U."
+   ],
+   "categories": [
+    "hep-ex"
+   ],
+   "inspire": 3248742,
+   "html": true,
+   "html_checked": "2026-12-31",
+   "added": "2026-12-31"
+  },
+  {
    "id": "2612.41994",
    "date": "2026-12-25",
-   "title": "Modular $A_5$ Inverse Seesaw Model for Neutrinos",
-   "abstract": "We perform a detailed study of neutrino masses and lepton mixing in the framework of modular $A_5$ flavor symmetry realized through the inverse seesaw mechanism. The construction of the weight-2 quintet modular forms of level 5 in terms of Dedekind eta-functions gives the modular structure needed to describe the flavor dependent Yukawa couplings. The inverse seesaw mechanism naturally allows for small active neutrino masses, while permitting an extended neutral fermion sector. We perform a numerical analysis to study the phenomenological viability of the model taking into account the present $3σ$ ranges of the neutrino oscillation data and the cosmological constraint on the sum of the absolute neutrino masses. We show that our numerical results reproduce the observed neutrino mixing parameters in the normal mass ordering with a minimum chi-square value of $χ_{\\min}^{2}\\simeq 1.48$. We also investigate the dependence of the neutrino mixing observables and the Dirac CP-violating phase on the complex modulus parameter \\(τ\\). Finally we discuss implications of the model for neutrinoless double beta decay and study the correlation between the effective Majorana mass $\\lvert m_{ee}\\rvert$ and the lightest active neutrino mass.",
+   "title": "Neutrino Masses and Mixing in $A_5$ Modular Flavor Model with Inverse Seesaw",
+   "abstract": "We present a detailed study of neutrino masses and lepton mixing in the framework of modular $A_5$ flavor symmetry framework incorporating the inverse seesaw mechanism. The construction of the weight-2 quintet modular forms of level 5 in terms of Dedekind eta-functions, providing the modular structure required to describe the flavor dependent Yukawa couplings. The inverse seesaw mechanism naturally accounts for small active neutrino masses, while permitting an extended neutral fermion sector. We investigate the phenomenologically viability of the model through a numerical analysis, taking into account the current $3σ$ ranges of the neutrino oscillation data and the cosmological constraint on the sum of neutrino masses. We show that our numerical results reproduce the observed neutrino mixing parameters in the normal mass ordering with a minimum chi-square value of $χ_{\\min}^{2}\\simeq 1.48$. We further test the dependence of the neutrino mixing observables and the Dirac CP-violating phase on the complex modulus parameter \\(τ\\). Finally, we discuss implications of the model for neutrinoless double beta decay and study the correlation between the effective Majorana mass $\\lvert m_{ee}\\rvert$ and the lightest active neutrino mass.",
    "authors": [
     {
      "n": "H. Bora",
